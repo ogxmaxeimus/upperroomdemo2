@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+.nohup*
+node_modules/
+.netlify/
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.idea/
+.vscode/
