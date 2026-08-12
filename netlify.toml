@@ -1,0 +1,10 @@
+[build]
+  publish = "."
+  command = "echo 'Static site — no build step'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
+  conditions = {Path = "!/*.html !/css/* !/js/* !/assets/* !/favicon*"}
